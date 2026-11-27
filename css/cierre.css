@@ -10,6 +10,12 @@
 .panel-cta .boton.secundario { border-color: color-mix(in srgb, var(--sobre-tinta) 45%, transparent); color: var(--sobre-tinta); }
 .panel-cta .boton.secundario:hover { background: color-mix(in srgb, var(--sobre-tinta) 12%, transparent); border-color: var(--sobre-tinta); }
 .logo-grande { margin: 0 auto 24px; border-radius: 20px; }
+/* Código QR: a un lado del texto (debajo en pantallas angostas). Siempre sobre blanco para que la cámara lo lea. */
+.panel-cta.con-qr { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 40px 56px; }
+.qr { margin: 0; justify-self: center; display: grid; gap: 14px; justify-items: center; }
+.qr img { width: min(260px, 100%); height: auto; border-radius: 8px; background: #fff; }
+.qr figcaption { max-width: 22ch; font-size: 1rem; line-height: 1.45; color: color-mix(in srgb, var(--sobre-tinta) 76%, transparent); }
+.qr strong { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--ambar); }
 .pie-nota { color: var(--suave); font-size: 0.9rem; margin-top: 20px; }
 .panel-cta .pie-nota { color: color-mix(in srgb, var(--sobre-tinta) 60%, transparent); }
 
@@ -25,6 +31,7 @@
 .pie-base p { margin: 0; color: var(--suave); font-size: 0.88rem; }
 
 @media (max-width: 960px) {
+  .panel-cta.con-qr { grid-template-columns: minmax(0, 1fr); }
   .pie-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pie-marca { grid-column: 1 / -1; }
 }

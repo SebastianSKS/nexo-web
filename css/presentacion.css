@@ -8,6 +8,7 @@ html.presentacion::-webkit-scrollbar { display: none; }
 .presentacion .hero { padding-top: 48px; }
 .presentacion .slide h2 { font-size: clamp(2.3rem, 4.6vw, 3.8rem); }
 .presentacion .lead, .presentacion .lista-ok, .presentacion .pasos-num { font-size: 1.15rem; }
+.presentacion .qr img { width: min(340px, 42vh); }
 .presentacion .oculto-al-inicio { opacity: 1; transform: none; }
 .presentacion #recorrido .lead { display: none; }
 .presentacion .paneles .ventana { width: fit-content; margin-inline: auto; }
