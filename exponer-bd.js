@@ -1,4 +1,4 @@
-// Página para exponer la base de datos de Nexo. Abre nexo.db con SQLite de verdad (sql.js, SQLite compilado a WebAssembly)
+// Página para exponer la base de datos de Xook. Abre nexo.db con SQLite de verdad (sql.js, SQLite compilado a WebAssembly)
 // en cuanto carga la página, y de ella salen las cifras, el diagrama, las reglas y los datos: nada está escrito a mano.
 // Incluye el modo presentación del sitio (P; flechas; N para las notas). Todo se pinta con textContent, nunca con innerHTML.
 (function () {

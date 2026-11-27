@@ -1,5 +1,5 @@
 // Vuelve a hacer las capturas de assets/capturas/ a partir de la aplicación (Edge sin cabeza, perfil limpio, datos inventados
-// y la hora movida a un lunes por la mañana). Uso: sirve la carpeta «out» de Nexo (npm run build) en el puerto 4173 y ejecuta
+// y la hora movida a un lunes por la mañana). Uso: sirve la carpeta «out» de Xook (npm run build) en el puerto 4173 y ejecuta
 //   node tools/capturas.mjs
 // Después convierte los PNG a WebP: node tools/a-webp.py (necesita Pillow). Variables: NEXO_URL, EDGE.
 import { spawn, spawnSync } from "node:child_process";
@@ -87,7 +87,7 @@ const promedio = {
   ].map((m, i) => ({ id: `pm${i}`, nombre: m[0], creditos: m[1], evaluaciones: m[2].map((e, j) => ({ id: `pe${i}${j}`, nombre: e[0], peso: e[1], calificacion: e[2] })) })),
 };
 
-const guias = ["bienvenida", "video", "musica", "documentos", "herramienta", "carpetas", "calendario", "horario", "calculadora", "configuracion", "atajos"];
+const guias = ["bienvenida", "video", "musica", "documentos", "herramienta", "carpetas", "calendario", "horario", "calculadora", "configuracion", "atajos", "repaso"];
 const sembrar = (tema, idioma) => `
   localStorage.setItem("nexushub-guias-vistas", ${JSON.stringify(JSON.stringify(guias))});
   localStorage.setItem("nexushub-tour-visto", "1");
@@ -140,7 +140,9 @@ await ir("/documentos/desbloquear-pdf", "desbloquear-pdf");
 await ir("/calculadora", "calculadora");
 // Promedio: la otra pestaña de la Calculadora, con las calificaciones y lo que falta para aprobar.
 await ir("/calculadora", "promedio", 2500, async () => { await ev(`[...document.querySelectorAll("button, [role=radio], [role=tab]")].find((b) => b.textContent.trim() === "Promedio")?.click()`); });
-await ir("/configuracion", "configuracion", 2500, async () => { await ev(`document.querySelector('[data-ajuste-ahorro], h2')?.scrollIntoView()`); });
+await ir("/configuracion?categoria=apariencia", "configuracion");
+// El modo de bajo consumo vive en la categoría Sistema.
+await ir("/configuracion?categoria=sistema&ajuste=bajo-consumo", "bajo-consumo", 3500);
 // Repaso: una tarjeta en pleno estudio, con la respuesta ya mostrada y los tres botones para calificarla.
 await ir("/repaso?mazo=m1&modo=estudio", "repaso", 2500, async () => { await ev(`[...document.querySelectorAll("button")].find((b) => /Mostrar respuesta/.test(b.textContent))?.click()`); });
 await ir("/inicio", "buscador", 2500, async () => { await buscar("fisica"); await esperar(800); });

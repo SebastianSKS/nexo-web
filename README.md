@@ -1,9 +1,9 @@
-# Nexo · página de presentación
+# Xook · página de presentación
 
 [![Comprobar](https://github.com/SebastianSKS/nexo-web/actions/workflows/comprobar.yml/badge.svg)](https://github.com/SebastianSKS/nexo-web/actions/workflows/comprobar.yml)
 [![Página en línea](https://img.shields.io/badge/p%C3%A1gina-en%20l%C3%ADnea-3b8cff)](https://sebastiansks.github.io/nexo-web/)
 
-La página web de [Nexo](https://github.com/SebastianSKS/nexushub), la aplicación de escritorio para estudiantes. Sirve para **presentarla y explicarla**: se ve como una página de producto y también se puede **proyectar como una presentación**.
+La página web de [Xook](https://github.com/SebastianSKS/nexushub), la aplicación de escritorio para estudiantes. Sirve para **presentarla y explicarla**: se ve como una página de producto y también se puede **proyectar como una presentación**.
 
 Es un sitio estático, sin dependencias ni pasos de compilación: HTML, CSS y un poco de JavaScript.
 
@@ -45,7 +45,7 @@ Español e inglés (botón **EN / ES**), tema «papel» (claro, el de siempre) y
 - `assets/video/`: el video de la portada (poco más de un minuto, sin sonido, con subtítulos) y su imagen.
 - `assets/og.png`: la imagen que se ve al compartir el enlace.
 - `assets/fuentes/`: la tipografía de los titulares (Fraunces, licencia SIL OFL).
-- `assets/db/` y `base-de-datos.html` / `exponer-bd.html`: la base de datos de Nexo funcionando en el navegador (SQLite) y su versión para exponer.
+- `assets/db/` y `base-de-datos.html` / `exponer-bd.html`: la base de datos de Xook funcionando en el navegador (SQLite) y su versión para exponer.
 - `tools/`: para rehacer las capturas, el video y la imagen para compartir, y para comprobar el sitio.
 
 La versión y el enlace de descarga se leen solos del último *release* de GitHub. Si no hay red, el botón lleva a la página de versiones.
@@ -63,11 +63,11 @@ python tools/horario-ejemplo.py
 node tools/grabar-video.mjs
 ```
 
-Necesita Edge y ffmpeg. Deja `nexo-demo.mp4` en la carpeta temporal; cópialo a `assets/video/` y saca la imagen de portada de uno de sus primeros fotogramas (`poster.webp`). En Git Bash, anteponer `MSYS_NO_PATHCONV=1` al comando de compilación: si no, convierte `/nexo-web/demo` en una ruta de Windows.
+Necesita Edge y ffmpeg. Deja `xook-demo.mp4` en la carpeta temporal; cópialo a `assets/video/` y saca la imagen de portada de uno de sus primeros fotogramas (`poster.webp`). En Git Bash, anteponer `MSYS_NO_PATHCONV=1` al comando de compilación: si no, convierte `/nexo-web/demo` en una ruta de Windows.
 
 ## Rehacer las capturas
 
-Con la carpeta `out` de Nexo servida en el puerto 4173 (`npm run build` en el repositorio de la app):
+Con la carpeta `out` de Xook servida en el puerto 4173 (`npm run build` en el repositorio de la app):
 
 ```bash
 node tools/capturas.mjs

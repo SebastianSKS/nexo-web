@@ -8,9 +8,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex">
-<title>Nexo · Exponer la base de datos</title>
-<meta name="description" content="La base de datos de Nexo en orden de exposición: modelo, restricciones, pruebas y consultas, con SQLite funcionando en el navegador.">
-<link rel="icon" href="assets/icono/favicon-64.png" type="image/png">
+<title>Xook · Exponer la base de datos</title>
+<meta name="description" content="La base de datos de Xook en orden de exposición: modelo, restricciones, pruebas y consultas, con SQLite funcionando en el navegador.">
+<link rel="icon" href="assets/icono/favicon-xook.png" type="image/png">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/barra.css">
 <link rel="stylesheet" href="css/portada.css">
@@ -39,7 +39,7 @@
 
 <header class="barra" id="barra">
   <div class="contenedor barra-in">
-    <a class="marca" href="./"><img src="assets/icono/nexo-256.png" width="30" height="30" alt=""><span>Nexo</span></a>
+    <a class="marca" href="./"><img src="assets/icono/xook-256.png" width="30" height="30" alt=""><span>Xook</span></a>
     <nav class="enlaces" aria-label="Secciones">
       <a href="#modelo">Modelo</a>
       <a href="#reglas">Reglas</a>
@@ -62,12 +62,12 @@
 <main id="contenido">
 
 <!-- 1. Portada -->
-<section class="slide hero" id="portada" data-notas="Presentarse y decir de qué trata: la base de datos de Nexo, una aplicación de escritorio para estudiantes. La base ya está abierta en esta misma página: los números de la derecha salen de ella en vivo, no están escritos a mano. Pulsar «Empezar a exponer» o la tecla P para pasar a pantalla completa.">
+<section class="slide hero" id="portada" data-notas="Presentarse y decir de qué trata: la base de datos de Xook, una aplicación de escritorio para estudiantes. La base ya está abierta en esta misma página: los números de la derecha salen de ella en vivo, no están escritos a mano. Pulsar «Empezar a exponer» o la tecla P para pasar a pantalla completa.">
   <div class="contenedor">
     <div class="hero-in">
       <div class="hero-texto">
         <p class="etiqueta">Taller de Bases de Datos · Práctica 3</p>
-        <h1>La base de datos de <em>Nexo.</em></h1>
+        <h1>La base de datos de <em>Xook.</em></h1>
         <p class="lead">Diez tablas que guardan lo que un estudiante usa cada día, con reglas que impiden que los datos se rompan. Y funcionando de verdad, aquí mismo.</p>
         <div class="cta-fila">
           <button type="button" class="boton primario grande" id="btn-empezar"><svg class="ic"><use href="#i-play"/></svg>Empezar a exponer</button>
@@ -94,12 +94,12 @@
   </div>
 </section>
 
-<!-- 2. Qué guarda Nexo -->
-<section class="slide" id="que-guarda" data-notas="Explicar qué guarda Nexo en tres grupos: el semestre, el día a día y los archivos. No leer las tablas una por una: solo decir que en total son diez y que enseguida se ve cómo se conectan.">
+<!-- 2. Qué guarda Xook -->
+<section class="slide" id="que-guarda" data-notas="Explicar qué guarda Xook en tres grupos: el semestre, el día a día y los archivos. No leer las tablas una por una: solo decir que en total son diez y que enseguida se ve cómo se conectan.">
   <div class="contenedor">
     <div class="encabezado">
       <p class="etiqueta">El punto de partida</p>
-      <h2>Qué guarda <em>Nexo</em></h2>
+      <h2>Qué guarda <em>Xook</em></h2>
     </div>
     <div class="rejilla tres-col">
       <article class="tarjeta"><svg class="ic grande"><use href="#i-reloj"/></svg><h3>Tu semestre</h3><p>Las materias, cómo se evalúa cada una y en qué días y horas se cursan.</p><div class="tablas-chips"><code>materia</code><code>evaluacion</code><code>clase</code></div></article>
@@ -111,7 +111,7 @@
 </section>
 
 <!-- 3. Modelo -->
-<section class="slide" id="modelo" data-notas="Señalar la materia arriba: de ella cuelgan sus evaluaciones, sus clases y su carpeta, y la carpeta guarda los archivos. Cada línea es una relación de uno a muchos. En amarillo las llaves primarias (PK) y en azul las foráneas (FK), las que apuntan a otra tabla. Las de la derecha no se relacionan porque Nexo es de un solo usuario.">
+<section class="slide" id="modelo" data-notas="Señalar la materia arriba: de ella cuelgan sus evaluaciones, sus clases y su carpeta, y la carpeta guarda los archivos. Cada línea es una relación de uno a muchos. En amarillo las llaves primarias (PK) y en azul las foráneas (FK), las que apuntan a otra tabla. Las de la derecha no se relacionan porque Xook es de un solo usuario.">
   <div class="contenedor">
     <div class="encabezado">
       <p class="etiqueta">Diseño</p>
@@ -121,7 +121,7 @@
       <div class="arbol" id="arbol"><p class="suave">Cargando el modelo…</p></div>
       <aside class="aparte">
         <h3>Tablas independientes</h3>
-        <p class="suave">Nexo es de un solo usuario, así que estas no necesitan relacionarse con otras.</p>
+        <p class="suave">Xook es de un solo usuario, así que estas no necesitan relacionarse con otras.</p>
         <div class="sueltas" id="sueltas"></div>
       </aside>
     </div>
@@ -220,12 +220,12 @@
 <!-- 9. Cierre -->
 <section class="slide cierre" id="cierre" data-notas="Cierre: lo que sigue es llevar esta base a la propia aplicación, pasando los datos de archivos JSON a SQLite y haciendo los reportes con consultas SQL. Dar las gracias y abrir el turno de preguntas.">
   <div class="contenedor"><div class="panel-cta centrado">
-    <img class="logo-grande" src="assets/icono/nexo-256.png" width="96" height="96" alt="">
+    <img class="logo-grande" src="assets/icono/xook-256.png" width="96" height="96" alt="">
     <h2>Lo que <em>sigue</em></h2>
-    <p class="lead">Llevar esta base a la propia aplicación: pasar los datos de Nexo de archivos JSON a SQLite y hacer los reportes con consultas SQL.</p>
+    <p class="lead">Llevar esta base a la propia aplicación: pasar los datos de Xook de archivos JSON a SQLite y hacer los reportes con consultas SQL.</p>
     <div class="cta-fila centrado">
       <a class="boton primario grande" href="base-de-datos.html">Abrir la base completa</a>
-      <a class="boton secundario grande" href="./">Volver a Nexo</a>
+      <a class="boton secundario grande" href="./">Volver a Xook</a>
     </div>
     <p class="pie-nota">Gracias · ¿Preguntas?</p>
   </div></div>

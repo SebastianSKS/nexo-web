@@ -1,10 +1,10 @@
-# Guion para presentar Nexo
+# Guion para presentar Xook
 
-Unos **6 a 8 minutos**. Abre la página, pulsa **P** y ve pasando con las flechas. Con **N** ves en pantalla las notas de cada sección. Si puedes, ten Nexo abierto en otra ventana para las dos demostraciones (marcadas con ▶).
+Unos **6 a 8 minutos**. Abre la página, pulsa **P** y ve pasando con las flechas. Con **N** ves en pantalla las notas de cada sección. Si puedes, ten Xook abierto en otra ventana para las dos demostraciones (marcadas con ▶).
 
 ## Antes de empezar
 
-- Instala Nexo y ponle datos de ejemplo (un horario y un par de eventos), no los tuyos de verdad.
+- Instala Xook y ponle datos de ejemplo (un horario y un par de eventos), no los tuyos de verdad.
 - Ten a mano un PDF con una palabra que puedas buscar.
 - Prueba la conexión: el botón de descarga y la versión se leen de GitHub.
 
@@ -12,7 +12,7 @@ Unos **6 a 8 minutos**. Abre la página, pulsa **P** y ve pasando con las flecha
 
 El video de la portada (poco más de un minuto, sin sonido) cuenta lo esencial: puedes dejarlo correr mientras hablas.
 
-> «Esto es Nexo: una app para Windows hecha para estudiantes. En vez de diez pestañas y apps sueltas, un solo lugar para el horario, el calendario, las tareas, los documentos, la música y el video. No pide cuenta, todo se queda en tu computadora y por el momento es gratis.»
+> «Esto es Xook: una app para Windows hecha para estudiantes. En vez de diez pestañas y apps sueltas, un solo lugar para el horario, el calendario, las tareas, los documentos, la música y el video. No pide cuenta, todo se queda en tu computadora y por el momento es gratis.»
 
 ## 2. Tu día · 45 s
 
@@ -27,7 +27,7 @@ Recorre sin leer todas las tarjetas. Resalta tres:
 - **Horario desde una foto**: escaneas la imagen que te mandaron y se llena solo.
 - **Una carpeta por materia**: se crean desde tu horario.
 - **18 herramientas de documentos** que funcionan sin internet.
-- **Repaso**: tarjetas de estudio que Nexo te repite justo antes de que se te olviden.
+- **Repaso**: tarjetas de estudio que Xook te repite justo antes de que se te olviden.
 
 Aclara: la música de Spotify pide Premium; lo demás no depende de Spotify.
 
@@ -45,7 +45,7 @@ Usa las teclas **1 a 9** para cambiar de pantalla: Horario, Calendario, Document
 
 ## 6. Documentos · 30 s
 
-> «Dieciocho herramientas, sin subir nada. Si tienes Office instalado, Nexo lo usa para que el resultado salga idéntico.»
+> «Dieciocho herramientas, sin subir nada. Si tienes Office instalado, Xook lo usa para que el resultado salga idéntico.»
 
 ## 7. Hazlo tuyo · 45 s
 
@@ -57,7 +57,7 @@ Sin cuenta, todo en tu computadora, actualizaciones firmadas y verificadas. El c
 
 ## 9. Equipos modestos · 45 s
 
-> «No todos tienen una laptop potente. Nexo lo nota y activa solo un modo de bajo consumo.»
+> «No todos tienen una laptop potente. Xook lo nota y activa solo un modo de bajo consumo.»
 
 Las cifras (0.13 s y 0.7 s) salen de una prueba con el procesador limitado a una sexta parte: son de esa prueba, no una promesa para todos los equipos.
 
@@ -73,9 +73,9 @@ Tres pasos: descargar, instalar (sin permisos de administrador) y seguir los «P
 
 Adelántate a lo que van a preguntar:
 
-- **¿Mac o celular?** Por ahora no: Nexo es para Windows 10 y 11 y para Linux (.deb y AppImage).
+- **¿Mac o celular?** Por ahora no: Xook es para Windows 10 y 11 y para Linux (.deb y AppImage).
 - **Windows me muestra un aviso al instalar.** Es normal en apps nuevas (SmartScreen): «Más información» y «Ejecutar de todos modos».
-- **¿Spotify?** Pide Premium para reproducir dentro de Nexo; además Spotify limita las apps nuevas a cuentas autorizadas a mano.
+- **¿Spotify?** Pide Premium para reproducir dentro de Xook; además Spotify limita las apps nuevas a cuentas autorizadas a mano.
 - **¿Cuánto cuesta?** Por el momento es gratis. Lo único de pago es Spotify Premium, y eso es de Spotify.
 - **¿Y mis datos?** Se quedan en tu computadora; hay copia de seguridad para pasarlos a otra.
 

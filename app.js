@@ -1,4 +1,4 @@
-/* Nexo · página de presentación. Sin dependencias.
+/* Xook · página de presentación. Sin dependencias.
    - El texto está escrito en español en el HTML; lo que lleva data-en (o data-en-alt, data-en-title…) tiene su versión en inglés.
    - Tema, idioma y color de acento se recuerdan en este navegador.
    - Modo presentación: tecla P (o el botón ▶). Flechas para pasar de sección, 1–9 para cambiar de pantalla en «Recorrido», Esc para salir. */
@@ -42,7 +42,7 @@
         el.setAttribute(ATRIBUTOS[k], l === "en" ? el.dataset[k] : el.dataset[guardado]);
       });
     });
-    document.title = l === "en" ? "Nexo · Your degree in one place" : "Nexo · Tu carrera en un solo lugar";
+    document.title = l === "en" ? "Xook · Your degree in one place" : "Xook · Tu carrera en un solo lugar";
     var btn = $("#btn-idioma .txt-idioma");
     if (btn) btn.textContent = l === "en" ? "ES" : "EN";
     pintarVersion();
@@ -74,7 +74,7 @@
   function pintarVersion() {
     var t = textos[idioma];
     $$(".ver-actual").forEach(function (el) {
-      var txt = versionPublicada ? t.version.replace("{v}", versionPublicada) : (el.closest(".hero") ? "Nexo" : "");
+      var txt = versionPublicada ? t.version.replace("{v}", versionPublicada) : (el.closest(".hero") ? "Xook" : "");
       if (versionPublicada && tamanoMB && !el.closest(".hero")) txt += " · " + tamanoMB + " MB";
       el.textContent = txt;
     });
@@ -325,7 +325,7 @@
     document.addEventListener("click", function (e) {
       var compartir = e.target.closest && e.target.closest("#btn-compartir");
       if (!compartir) return;
-      var datos = { title: "Nexo", text: idioma === "en" ? "Nexo: your degree in one place" : "Nexo: tu carrera en un solo lugar", url: location.href.split("#")[0] };
+      var datos = { title: "Xook", text: idioma === "en" ? "Xook: your degree in one place" : "Xook: tu carrera en un solo lugar", url: location.href.split("#")[0] };
       if (navigator.share) { navigator.share(datos).catch(function () {}); return; }
       var listo = function () { var t = compartir.textContent; compartir.textContent = idioma === "en" ? "Copied!" : "¡Copiado!"; setTimeout(function () { compartir.textContent = t; }, 1800); };
       if (navigator.clipboard) navigator.clipboard.writeText(datos.url).then(listo).catch(function () {});

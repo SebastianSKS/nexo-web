@@ -1,4 +1,4 @@
--- Base de datos de Nexo (SQLite / libSQL, compatible con Turso)
+-- Base de datos de Xook (SQLite / libSQL, compatible con Turso)
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE materia (

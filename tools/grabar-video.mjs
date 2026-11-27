@@ -1,4 +1,4 @@
-// Graba el video de presentación de Nexo con la demo (datos inventados): Edge sin cabeza + capturas de pantalla continuas + ffmpeg.
+// Graba el video de presentación de Xook con la demo (datos inventados): Edge sin cabeza + capturas de pantalla continuas + ffmpeg.
 import { spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
@@ -112,7 +112,7 @@ await ir("/inicio/");
 
 // ——— Escena 1: Tu día ———
 await seguir();
-await cap("Al abrir Nexo, tu día de un vistazo");
+await cap("Al abrir Xook, tu día de un vistazo");
 await esperar(2800);
 const dia = await ev(`__centro(() => [...document.querySelectorAll('h2,h3')].find(h => /Tu día/.test(h.textContent)))`);
 if (dia) { await ev(`__mover(${dia.x + 260}, ${dia.y + 60})`); }
@@ -132,7 +132,7 @@ await cap("Empieza con una foto del horario que te dieron");
 await esperar(2400);
 await clicEn(boton("Escanear imagen"));
 await esperar(900);
-await cap("Nexo lo lee: materias, días y horas");
+await cap("Xook lo lee: materias, días y horas");
 const doc = await send("DOM.getDocument", { depth: -1 });
 const inp = await send("DOM.querySelector", { nodeId: doc.root.nodeId, selector: "input[type=file]" });
 await send("DOM.setFileInputFiles", { files: [IMAGEN_HORARIO], nodeId: inp.nodeId });
@@ -141,7 +141,7 @@ await esperar(2600);
 await cap("Revisas, guardas y listo");
 await clicEn(boton("Guardar horario"));
 await esperar(900);
-await cap("Antes de cada clase, Nexo te avisa");
+await cap("Antes de cada clase, Xook te avisa");
 await esperar(3000);
 
 // ——— Escena 3: búsqueda ———
@@ -180,9 +180,9 @@ await clicEn(boton("Mostrar respuesta"));
 await esperar(1600);
 await cap("Calificas qué tan bien te la supiste");
 await esperar(2000);
-await clicEn(boton("^Bien$"));
+await clicEn(boton("^Bien"));
 await esperar(900);
-await cap("Nexo te la repite justo antes de que se te olvide");
+await cap("Xook te la repite justo antes de que se te olvide");
 await esperar(3000);
 
 // ——— Escena 6: documentos ———
@@ -196,7 +196,7 @@ await esperar(3200);
 
 // ——— Cierre ———
 await cap("");
-await ev(`(() => { const e = document.createElement("div"); e.id = "__fin"; e.style.cssText = "position:fixed;inset:0;z-index:100000;background:#f5f2ea;color:#16181d;display:grid;place-content:center;text-align:center;gap:14px;font-family:Georgia,serif;opacity:0;transition:opacity .6s"; e.innerHTML = '<div style="font:700 22px Segoe UI,sans-serif;letter-spacing:.14em;color:#5a5e67">NEXO</div><div style="font-size:64px;font-weight:700;line-height:1.05">Tu carrera,<br><i style=\\'color:#1b4fd8;font-weight:400\\'>en un solo lugar.</i></div><div style="font:500 22px Segoe UI,sans-serif;color:#5a5e67;margin-top:10px">Gratis por ahora · Windows y Linux</div><div style="font:600 24px Segoe UI,sans-serif;margin-top:6px">sebastiansks.github.io/nexo-web</div>'; document.body.append(e); requestAnimationFrame(() => e.style.opacity = 1); })()`);
+await ev(`(() => { const e = document.createElement("div"); e.id = "__fin"; e.style.cssText = "position:fixed;inset:0;z-index:100000;background:#f5f2ea;color:#16181d;display:grid;place-content:center;text-align:center;gap:14px;font-family:Georgia,serif;opacity:0;transition:opacity .6s"; e.innerHTML = '<div style="font:700 22px Segoe UI,sans-serif;letter-spacing:.14em;color:#5a5e67">XOOK</div><div style="font-size:64px;font-weight:700;line-height:1.05">Tu carrera,<br><i style=\\'color:#1b4fd8;font-weight:400\\'>en un solo lugar.</i></div><div style="font:500 22px Segoe UI,sans-serif;color:#5a5e67;margin-top:10px">Gratis por ahora · Windows y Linux</div><div style="font:600 24px Segoe UI,sans-serif;margin-top:6px">sebastiansks.github.io/nexo-web</div>'; document.body.append(e); requestAnimationFrame(() => e.style.opacity = 1); })()`);
 await esperar(3000);
 await pausar();
 activo = false; await bucle;
@@ -213,7 +213,7 @@ lista.push(`file 'f/${String(frames.at(-1).n).padStart(6, "0")}.jpg'`);
 fs.writeFileSync(path.join(SALIDA, "lista.txt"), lista.join("\n"));
 const total = (frames.at(-1).ts - frames[0].ts) / 1000;
 console.log(`fotogramas: ${frames.length} · duración: ${total.toFixed(1)} s`);
-const r = spawnSync("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-vf", `fps=30,scale=${ANCHO}:${ALTO},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-movflags", "+faststart", "-an", "nexo-demo.mp4"], { cwd: SALIDA, encoding: "utf8" });
+const r = spawnSync("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-vf", `fps=30,scale=${ANCHO}:${ALTO},format=yuv420p`, "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-movflags", "+faststart", "-an", "xook-demo.mp4"], { cwd: SALIDA, encoding: "utf8" });
 console.log(r.status === 0 ? "mp4 listo" : r.stderr.slice(-600));
-console.log("tamaño MB:", (fs.statSync(path.join(SALIDA, "nexo-demo.mp4")).size / 1048576).toFixed(2));
+console.log("tamaño MB:", (fs.statSync(path.join(SALIDA, "xook-demo.mp4")).size / 1048576).toFixed(2));
 process.exit(0);
