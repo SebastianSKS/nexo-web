@@ -28,16 +28,17 @@ main .slide:nth-of-type(even) { background: var(--fondo-alt); }
 .cta-fila { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .cta-fila.centrado { justify-content: center; }
 
-.disponible-para { margin-top: 20px; }
-.disponible-etiqueta { margin: 0 0 9px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--suave); }
-.disponible-para.centrado { text-align: center; }
-.disponible-chips { display: flex; flex-wrap: wrap; gap: 10px; }
-.disponible-para.centrado .disponible-chips { justify-content: center; }
-.disponible-chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 10px; border-radius: 999px; background: var(--capa); border: 1px solid var(--borde); font-size: 0.92rem; font-weight: 600; color: var(--texto); }
-a.disponible-enlace { text-decoration: none; transition: border-color 0.2s, background 0.2s; }
-a.disponible-enlace:hover { border-color: var(--acento); background: color-mix(in srgb, var(--acento) 10%, var(--capa)); }
+/* Botones de descarga: Windows y Linux del mismo tamaño, cada uno con su logo, para que ninguno quede escondido. */
+.boton.doble { justify-content: flex-start; gap: 14px; min-width: 206px; padding: 12px 22px 12px 20px; text-align: left; }
+.boton.doble .logo-ic { width: 28px; height: 28px; }
+.boton.doble span { display: grid; font-size: 1.22rem; line-height: 1.2; }
+.boton.doble small { font-size: 0.78rem; font-weight: 500; opacity: 0.82; }
+.boton.linux { background: var(--ambar); color: #16181d; }
+.boton.linux:hover { background: var(--acento); color: var(--acento-texto); transform: translateY(-1px); box-shadow: 0 10px 22px -10px var(--acento); }
+.descarga-nota { margin: 14px 0 0; font-size: 0.9rem; color: var(--suave); }
+.descarga-nota a { color: var(--texto); font-weight: 600; }
 
-/* La nota de "paso 1 en Linux" de la sección Empezar: un texto aparte, no un chip. */
+/* La nota de "paso 1 en Linux" de la sección Empezar. */
 .nota-linux { margin-top: 14px; font-size: 0.88rem; color: var(--suave); }
 .nota-linux code { font-family: var(--mono); background: var(--fondo-alt); padding: 1px 5px; border-radius: 4px; }
 
@@ -73,4 +74,5 @@ a.disponible-enlace:hover { border-color: var(--acento); background: color-mix(i
 }
 @media (max-width: 560px) {
   .cta-fila .boton.grande { width: 100%; }
+  .cta-fila .boton.doble { justify-content: center; }
 }

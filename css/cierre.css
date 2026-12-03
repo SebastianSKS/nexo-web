@@ -7,6 +7,9 @@
 .panel-cta h2 em { color: var(--ambar); }
 .panel-cta .boton.primario { background: var(--ambar); color: #16181d; }
 .panel-cta .boton.primario:hover { background: var(--sobre-tinta); color: var(--tinta); }
+.panel-cta .boton.linux { background: var(--sobre-tinta); color: var(--tinta); }
+.panel-cta .boton.linux:hover { background: var(--ambar); color: #16181d; }
+.panel-cta .descarga-nota, .panel-cta .descarga-nota a { color: color-mix(in srgb, var(--sobre-tinta) 76%, transparent); }
 .panel-cta .boton.secundario { border-color: color-mix(in srgb, var(--sobre-tinta) 45%, transparent); color: var(--sobre-tinta); }
 .panel-cta .boton.secundario:hover { background: color-mix(in srgb, var(--sobre-tinta) 12%, transparent); border-color: var(--sobre-tinta); }
 .logo-grande { margin: 0 auto 24px; border-radius: 20px; }
